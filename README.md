@@ -54,3 +54,7 @@ npm run build   # genera de nuevo la carpeta dist/
 
 La única dependencia "de plataforma" se sustituyó por `src/instinct-files.tsx`,
 que guarda los ajustes en localStorage. Todo lo demás es estándar.
+
+## Demo
+
+https://magodago.github.io/el-pulsador-magico/
